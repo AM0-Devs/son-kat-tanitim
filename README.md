@@ -13,6 +13,9 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
 - **Dört karakter:** Madenci, Hırsız, Şövalye ve Büyücü.
 - **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
+- **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
+- **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
+- **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, kamp yavaş yavaş kalabalıklaşır.
 - **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
 - **Altı boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
@@ -24,13 +27,19 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | | |
 |---|---|
 | ![Kamp](gorseller/kamp.png) | ![Karakterler](gorseller/karakterler.png) |
-| Kamp ateşi, turlar arasında döndüğün yer | Dört karakter |
+| Kamp, onardıkça büyür ve kalabalıklaşır | Dört karakter |
 | ![Kraliçe](gorseller/kralice.png) | ![Güç seçimi](gorseller/gucler.png) |
 | Kraliçe saldırmadan önce nereye vuracağını gösterir | Her turda farklı güçler |
 | ![Kemik katları](gorseller/kemik-katlari.png) | ![Silahçı](gorseller/silahlar.png) |
 | Derinlerde duvarlar taş değil | Silahçıda kartları yana kaydırıp seçersin |
 | ![Kan taşı](gorseller/kan-tasi.png) | ![Çan](gorseller/can.png) |
 | Soru işaretli bir oda: can ver, güç al. Sağ üstte harita | Çanı çalarsan duyarlar |
+| ![Silah yolları](gorseller/silah-yollari.png) | ![Buzlu çekiç](gorseller/buzlu-cekic.png) |
+| Bosstan düşen özle silahına bir yol seçersin | Buzlu çekiç vurduğunu dondurur |
+| ![Su basmış kat](gorseller/su-basmis-kat.png) | ![Avcı](gorseller/avci.png) |
+| Su basmış kat: kristalli taşa vurursan suyu elektrik çarpar | Avcı ölmez, oyalanırsan peşine düşer |
+| ![Sönen fenerler](gorseller/sonen-fenerler.png) | |
+| Fenerin sönmeden mangalları yak | |
 
 ## Durum
 

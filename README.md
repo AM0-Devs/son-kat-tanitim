@@ -1,0 +1,35 @@
+# Son Kat
+
+**Aşağı indikçe zorlaşan bir pixel art zindan oyunu.**
+
+![Kemik Kurdu ile dövüş](gorseller/kemik-kurdu.png)
+
+Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altınını alıp yukarı mı çıkacaksın, yoksa daha derine mi ineceksin? İnersen altının katlanır. Ölürsen hepsi aşağıda kalır.
+
+## Neler var
+
+- **Her seferinde değişen katlar:** odalar, tüccarlar, lanetli sandıklar ve karanlık köşeler her turda yeniden dizilir.
+- **Dört karakter:** Madenci, Hırsız, Şövalye ve Büyücü.
+- **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
+- **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
+- **Altı boss:** her birinin kendi oyunu var.
+- **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
+- **Seni hatırlayan bir maden:** öldüğün katta eski halinle karşılaşabilirsin.
+- **On bir farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
+
+## Görüntüler
+
+| | |
+|---|---|
+| ![Kamp](gorseller/kamp.png) | ![Karakterler](gorseller/karakterler.png) |
+| Kamp ateşi, turlar arasında döndüğün yer | Dört karakter |
+| ![Kraliçe](gorseller/kralice.png) | ![Güç seçimi](gorseller/gucler.png) |
+| Kraliçe saldırmadan önce nereye vuracağını gösterir | Her turda farklı güçler |
+| ![Kemik katları](gorseller/kemik-katlari.png) | |
+| Derinlerde duvarlar taş değil | |
+
+## Durum
+
+Oyun geliştirme aşamasında, henüz indirilebilir bir sürümü yok. Bu sayfa yalnızca tanıtım içindir, oyunun dosyalarını içermez.
+
+Godot ile yapılıyor. Klavye ve fare ya da oyun koluyla oynanır. Dili Türkçe.

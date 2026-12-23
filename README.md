@@ -9,6 +9,8 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 ## Neler var
 
 - **Her seferinde değişen katlar:** odalar, tüccarlar, lanetli sandıklar ve karanlık köşeler her turda yeniden dizilir.
+- **Soru işaretli odalar:** mezar, ayna, garip mantar, eski bir kol... Ne çıkacağını denemeden bilemezsin.
+- **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
 - **Dört karakter:** Madenci, Hırsız, Şövalye ve Büyücü.
 - **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
 - **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
@@ -25,8 +27,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Kamp ateşi, turlar arasında döndüğün yer | Dört karakter |
 | ![Kraliçe](gorseller/kralice.png) | ![Güç seçimi](gorseller/gucler.png) |
 | Kraliçe saldırmadan önce nereye vuracağını gösterir | Her turda farklı güçler |
-| ![Kemik katları](gorseller/kemik-katlari.png) | |
-| Derinlerde duvarlar taş değil | |
+| ![Kemik katları](gorseller/kemik-katlari.png) | ![Silahçı](gorseller/silahlar.png) |
+| Derinlerde duvarlar taş değil | Silahçıda kartları yana kaydırıp seçersin |
+| ![Kan taşı](gorseller/kan-tasi.png) | ![Çan](gorseller/can.png) |
+| Soru işaretli bir oda: can ver, güç al. Sağ üstte harita | Çanı çalarsan duyarlar |
 
 ## Durum
 

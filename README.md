@@ -15,7 +15,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
-- **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, kamp yavaş yavaş kalabalıklaşır.
+- **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
 - **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
 - **Altı boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
@@ -26,8 +26,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 
 | | |
 |---|---|
-| ![Kamp](gorseller/kamp.png) | ![Karakterler](gorseller/karakterler.png) |
-| Kamp, onardıkça büyür ve kalabalıklaşır | Dört karakter |
+| ![Kamp](gorseller/kamp.png) | ![Kampın binaları](gorseller/kamp-binalar.png) |
+| Kamp, onardıkça büyür ve kalabalıklaşır | Mutfak, falcı çadırı ve eski kuyu |
+| ![Gölet](gorseller/kamp-golet.png) | ![Karakterler](gorseller/karakterler.png) |
+| Kurtardığın her insan göletin yanına çadırını kurar | Dört karakter |
 | ![Kraliçe](gorseller/kralice.png) | ![Güç seçimi](gorseller/gucler.png) |
 | Kraliçe saldırmadan önce nereye vuracağını gösterir | Her turda farklı güçler |
 | ![Kemik katları](gorseller/kemik-katlari.png) | ![Silahçı](gorseller/silahlar.png) |
@@ -38,8 +40,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Bosstan düşen özle silahına bir yol seçersin | Buzlu çekiç vurduğunu dondurur |
 | ![Su basmış kat](gorseller/su-basmis-kat.png) | ![Avcı](gorseller/avci.png) |
 | Su basmış kat: kristalli taşa vurursan suyu elektrik çarpar | Avcı ölmez, oyalanırsan peşine düşer |
-| ![Sönen fenerler](gorseller/sonen-fenerler.png) | |
-| Fenerin sönmeden mangalları yak | |
+| ![Sönen fenerler](gorseller/sonen-fenerler.png) | ![Tüccar](gorseller/tuccar.png) |
+| Fenerin sönmeden mangalları yak | Tüccar, altınını aşağıda da harcatır |
+| ![Mezar](gorseller/mezar.png) | ![Kristal mağara](gorseller/kristal-magara.png) |
+| Mezarı kazarsan ne çıkacağı belli olmaz | Kristalli mağarada karanlıkta bekleyenler |
 
 ## Durum
 

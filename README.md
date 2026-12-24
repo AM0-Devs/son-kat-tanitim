@@ -17,6 +17,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
 - **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
+- **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
 - **Altı boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
 - **Seni hatırlayan bir maden:** öldüğün katta eski halinle karşılaşabilirsin.
@@ -44,6 +45,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Fenerin sönmeden mangalları yak | Tüccar, altınını aşağıda da harcatır |
 | ![Mezar](gorseller/mezar.png) | ![Kristal mağara](gorseller/kristal-magara.png) |
 | Mezarı kazarsan ne çıkacağı belli olmaz | Kristalli mağarada karanlıkta bekleyenler |
+| ![Çanta](gorseller/canta.png) | ![Takılar](gorseller/takilar.png) |
+| Çantada iki takı yuvası var, kalanlar torbada bekler | Bulduğun her takı deftere yazılır |
+| ![Kaynak](gorseller/kaynak.png) | ![Duraklatma](gorseller/duraklatma.png) |
+| Kamptaki kaynak, altın karşılığı kalıcı güç verir | Takıların ve güçlerin bir bakışta |
 
 ## Durum
 

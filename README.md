@@ -2,7 +2,7 @@
 
 **Aşağı indikçe zorlaşan bir pixel art zindan oyunu.**
 
-![Kemik Kurdu ile dövüş](gorseller/kemik-kurdu.png)
+![Ana menü](gorseller/ana-menu.png)
 
 Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altınını alıp yukarı mı çıkacaksın, yoksa daha derine mi ineceksin? İnersen altının katlanır. Ölürsen hepsi aşağıda kalır.
 
@@ -10,6 +10,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 
 - **Her seferinde değişen katlar:** odalar, tüccarlar, lanetli sandıklar ve karanlık köşeler her turda yeniden dizilir.
 - **Soru işaretli odalar:** mezar, ayna, garip mantar, eski bir kol... Ne çıkacağını denemeden bilemezsin.
+- **Gizli odalar:** bazı duvarlar çatlaktır. Vurup yıkarsan ardında bir zula, eski bir kamp ya da daha tuhaf bir şey çıkar.
 - **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
 - **Sekiz karakter:** Madenci, Hırsız, Şövalye, Büyücü, Kuşçu, Dalgıç, Fıçıcı ve Kâtip. Her biri başka türlü oynanır.
 - **Karaktere özel yetenekler:** yerin altına dal, duman at, kalkanını kaldır, zıpkınla çek ya da bir fıçının içinde yuvarlan.
@@ -17,6 +18,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
+- **Balık tutma:** kamptaki gölete olta at, doğru anda çek. Aşçı balığı pişirirse bir sonraki inişe küçük bir güçle başlarsın.
 - **Tur içi güçler ve evrim:** 30 güç var, bazıları birleşip bambaşka bir şeye dönüşür. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
 - **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
 - **Altı boss:** her birinin kendi oyunu var.
@@ -28,6 +30,18 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 
 | | |
 |---|---|
+| ![Kemik Kurdu](gorseller/kemik-kurdu.png) | ![Asansör](gorseller/asansor.png) |
+| Kemik Kurdu, altı bosstan biri | Her katın sonundaki soru: yukarı mı, daha derine mi? |
+| ![Asansörün pazarlığı](gorseller/asansor-pazarlik.png) | ![Tüccarın tezgâhı](gorseller/tuccar-tezgah.png) |
+| Asansör bazen durur ve senden bir şey ister | Tüccar baktığın mala göre laf eder |
+| ![Çatlak duvar](gorseller/gizli-duvar.png) | ![Zula](gorseller/gizli-zula.png) |
+| Çatlak duvara vurursan yıkılır | Ardından saklı bir altın zulası çıkabilir |
+| ![Kaide](gorseller/gizli-kaide.png) | ![Günün madeni](gorseller/gunun-madeni.png) |
+| Ya da kaidesinde bekleyen bir takı | Günün madeni herkes için aynıdır |
+| ![Balık tutma](gorseller/balik-cek.png) | ![Kömür sazanı](gorseller/balik-yakala.png) |
+| Çizgi yeşildeyken çek, yoksa misina kopar | Dokuz balık var, nadirleri derine indikçe gelir |
+| ![Mutfak](gorseller/mutfak.png) | ![Tur sonu](gorseller/tur-sonu.png) |
+| Mutfakta inmeden önce ne yiyeceğini seçersin | Ölürsen altının aşağıda kalır |
 | ![Kamp](gorseller/kamp.png) | ![Kampın binaları](gorseller/kamp-binalar.png) |
 | Kamp, onardıkça büyür ve kalabalıklaşır | Mutfak, falcı çadırı ve eski kuyu |
 | ![Gölet](gorseller/kamp-golet.png) | ![Karakterler](gorseller/karakterler.png) |

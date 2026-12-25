@@ -11,7 +11,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Her seferinde değişen katlar:** odalar, tüccarlar, lanetli sandıklar ve karanlık köşeler her turda yeniden dizilir.
 - **Soru işaretli odalar:** mezar, ayna, garip mantar, eski bir kol... Ne çıkacağını denemeden bilemezsin.
 - **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
-- **Dört karakter:** Madenci, Hırsız, Şövalye ve Büyücü.
+- **Sekiz karakter:** Madenci, Hırsız, Şövalye, Büyücü, Kuşçu, Dalgıç, Fıçıcı ve Kâtip. Her biri başka türlü oynanır.
 - **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
@@ -21,7 +21,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Altı boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
 - **Seni hatırlayan bir maden:** öldüğün katta eski halinle karşılaşabilirsin.
-- **On bir farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
+- **On dokuz farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
 
 ## Görüntüler
 
@@ -30,7 +30,11 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | ![Kamp](gorseller/kamp.png) | ![Kampın binaları](gorseller/kamp-binalar.png) |
 | Kamp, onardıkça büyür ve kalabalıklaşır | Mutfak, falcı çadırı ve eski kuyu |
 | ![Gölet](gorseller/kamp-golet.png) | ![Karakterler](gorseller/karakterler.png) |
-| Kurtardığın her insan göletin yanına çadırını kurar | Dört karakter |
+| Kurtardığın her insan göletin yanına çadırını kurar | Sekiz karakter, her birinin ayrı bir numarası var |
+| ![Kuşçu](gorseller/kuscu.png) | ![Dalgıç](gorseller/dalgic.png) |
+| Kuşçu kafesini yem diye bırakır, düşmanlar ona koşar | Dalgıç durunca yere kilitlenir ve çok sert vurur |
+| ![Fıçıcı](gorseller/fici.png) | ![Kâtip](gorseller/katip.png) |
+| Fıçıcı patlayan varilleri düşmanın üstüne yuvarlar | Kâtip altın harcayarak art arda özel vuruş yapar |
 | ![Kraliçe](gorseller/kralice.png) | ![Güç seçimi](gorseller/gucler.png) |
 | Kraliçe saldırmadan önce nereye vuracağını gösterir | Her turda farklı güçler |
 | ![Kemik katları](gorseller/kemik-katlari.png) | ![Silahçı](gorseller/silahlar.png) |

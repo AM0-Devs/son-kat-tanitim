@@ -16,7 +16,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
-- **Tur içi güçler:** bazıları birbiriyle birleşip daha da güçlenir.
+- **Tur içi güçler ve evrim:** 30 güç var, bazıları birleşip bambaşka bir şeye dönüşür. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
 - **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
 - **Altı boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
@@ -49,6 +49,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Çantada iki takı yuvası var, kalanlar torbada bekler | Bulduğun her takı deftere yazılır |
 | ![Kaynak](gorseller/kaynak.png) | ![Duraklatma](gorseller/duraklatma.png) |
 | Kamptaki kaynak, altın karşılığı kalıcı güç verir | Takıların ve güçlerin bir bakışta |
+| ![Birleşme](gorseller/evrim-birlesme.png) | ![Volkan](gorseller/evrim-volkan.png) |
+| Doğru iki güç bir araya gelince birleşir | Ateş ve bomba: Volkan |
+| ![Göktaşı](gorseller/evrim-goktasi.png) | ![Alevli kılıç](gorseller/evrim-alevli-kilic.png) |
+| Uydu taş ve buz: Göktaşı | Silahın da boss özüyle evrim geçirir |
 
 ## Durum
 

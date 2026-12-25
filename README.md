@@ -12,6 +12,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Soru işaretli odalar:** mezar, ayna, garip mantar, eski bir kol... Ne çıkacağını denemeden bilemezsin.
 - **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
 - **Sekiz karakter:** Madenci, Hırsız, Şövalye, Büyücü, Kuşçu, Dalgıç, Fıçıcı ve Kâtip. Her biri başka türlü oynanır.
+- **Karaktere özel yetenekler:** yerin altına dal, duman at, kalkanını kaldır, zıpkınla çek ya da bir fıçının içinde yuvarlan.
 - **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
@@ -57,6 +58,19 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Doğru iki güç bir araya gelince birleşir | Ateş ve bomba: Volkan |
 | ![Göktaşı](gorseller/evrim-goktasi.png) | ![Alevli kılıç](gorseller/evrim-alevli-kilic.png) |
 | Uydu taş ve buz: Göktaşı | Silahın da boss özüyle evrim geçirir |
+
+## Karakterlerin yetenekleri
+
+| | |
+|---|---|
+| ![Tünel](gorseller/tunel.png) | ![Kül Kesesi](gorseller/kul-kesesi.png) |
+| Madenci yerin altından gider, çıkınca düşmanları savurur | Hırsız duman atar, içindekiler onu göremez |
+| ![Siper Duruşu](gorseller/siper.png) | ![Büyü Prizması](gorseller/prizma.png) |
+| Şövalye vuruşu kalkanıyla karşılar ve sert karşılık verir | Büyücünün kristali her büyüyü üçe böler |
+| ![Sürü Islığı](gorseller/suru.png) | ![Zincir Zıpkın](gorseller/zipkin.png) |
+| Kuşçunun kanaryaları düşmanı sarıp gagalar | Dalgıç düşmanı zincirle yanına çeker |
+| ![Fıçıya Gir](gorseller/ficiya-gir.png) | ![Haciz](gorseller/haciz.png) |
+| Fıçıcı fıçının içinde yuvarlanır, çarptığını ezer | Kâtibin mühürlediği düşman çabuk ölürse bol altın verir |
 
 ## Durum
 

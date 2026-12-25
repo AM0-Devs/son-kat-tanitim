@@ -19,6 +19,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
 - **Balık tutma:** kamptaki gölete olta at, doğru anda çek. Aşçı balığı pişirirse bir sonraki inişe küçük bir güçle başlarsın.
+- **Hayvanlar:** madende yaralı bulduğun hayvanı kurtarırsın, peşine takılır ve sana yardım eder. Beş hayvan var, gölette tuttuğun balıklarla büyürler.
 - **Tur içi güçler ve evrim:** 30 güç var, bazıları birleşip bambaşka bir şeye dönüşür. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
 - **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
 - **Altı boss:** her birinin kendi oyunu var.
@@ -85,6 +86,19 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Kuşçunun kanaryaları düşmanı sarıp gagalar | Dalgıç düşmanı zincirle yanına çeker |
 | ![Fıçıya Gir](gorseller/ficiya-gir.png) | ![Haciz](gorseller/haciz.png) |
 | Fıçıcı fıçının içinde yuvarlanır, çarptığını ezer | Kâtibin mühürlediği düşman çabuk ölürse bol altın verir |
+
+## Hayvanlar
+
+| | |
+|---|---|
+| ![Yaralı kedi](gorseller/hayvan-yarali.png) | ![Hayvanlar ekranı](gorseller/hayvanlar.png) |
+| Madende yaralı bir hayvan bulursan yanına alabilirsin | İnişe kiminle gideceğini kampta seçersin |
+| ![Kurbağa](gorseller/hayvan-kurbaga.png) | ![Ocak Kedisi](gorseller/hayvan-kedi.png) |
+| Kurbağa diliyle bir düşmanı yakalayıp tutar | Ocak Kedisi canın azalınca iyileştirir |
+| ![Yarasa](gorseller/hayvan-yarasa.png) | ![Köstebek](gorseller/hayvan-kostebek.png) |
+| Büyümüş yarasanın çığlığı yakındakileri dondurur | Köstebek çatlak duvarı bulur, başında bekler |
+| ![Yavru Slime](gorseller/hayvan-slime.png) | ![Kamptaki hayvanlar](gorseller/hayvan-kamp.png) |
+| Yavru Slime'ın izine basan düşman yavaşlar | Yanına almadıkların kampta seni bekler |
 
 ## Efektler
 

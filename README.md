@@ -72,6 +72,15 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | ![Fıçıya Gir](gorseller/ficiya-gir.png) | ![Haciz](gorseller/haciz.png) |
 | Fıçıcı fıçının içinde yuvarlanır, çarptığını ezer | Kâtibin mühürlediği düşman çabuk ölürse bol altın verir |
 
+## Efektler
+
+| | |
+|---|---|
+| ![Vuruş](gorseller/vurus.png) | ![Patlama](gorseller/patlama.png) |
+| Vurduğun yerde ışık çakar, düşman yamyassı olur | Patlamalar odayı bir an aydınlatır |
+| ![Boss patlaması](gorseller/boss-patlamasi.png) | ![Kat açılışı](gorseller/kat-acilisi.png) |
+| Yenilen boss büyük bir patlamayla gider | Yeni kat, karakterinin etrafından açılır |
+
 ## Durum
 
 Oyun geliştirme aşamasında, henüz indirilebilir bir sürümü yok. Bu sayfa yalnızca tanıtım içindir, oyunun dosyalarını içermez.

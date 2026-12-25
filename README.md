@@ -14,25 +14,26 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Açıldıkça dolan harita:** komşu odalar gri görünür, içinde ne olduğunu girince öğrenirsin.
 - **Sekiz karakter:** Madenci, Hırsız, Şövalye, Büyücü, Kuşçu, Dalgıç, Fıçıcı ve Kâtip. Her biri başka türlü oynanır.
 - **Karaktere özel yetenekler:** yerin altına dal, duman at, kalkanını kaldır, zıpkınla çek ya da bir fıçının içinde yuvarlan.
-- **Altı silah:** kılıç, mızrak, hançer, çekiç, balta ve yay.
-- **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 18 yol var, ikisini karıştırabilirsin.
+- **Dokuz silah:** kılıç, mızrak, hançer, çekiç, balta, yay, bumerang, zincirli orak ve fener asası.
+- **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 27 yol var, ikisini karıştırabilirsin.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
 - **Balık tutma:** kamptaki gölete olta at, doğru anda çek. Aşçı balığı pişirirse bir sonraki inişe küçük bir güçle başlarsın.
 - **Hayvanlar:** madende yaralı bulduğun hayvanı kurtarırsın, peşine takılır ve sana yardım eder. Beş hayvan var, gölette tuttuğun balıklarla büyürler.
 - **Tur içi güçler ve evrim:** 30 güç var, bazıları birleşip bambaşka bir şeye dönüşür. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
 - **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
-- **Altı boss:** her birinin kendi oyunu var.
+- **Batık Şehir:** en dipte su altında kalmış bir şehir var. Sular bir yükselir bir çekilir, akıntı seni sürükler.
+- **Yedi boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
 - **Seni hatırlayan bir maden:** öldüğün katta eski halinle karşılaşabilirsin.
-- **On dokuz farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
+- **Yirmi farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
 
 ## Görüntüler
 
 | | |
 |---|---|
 | ![Kemik Kurdu](gorseller/kemik-kurdu.png) | ![Asansör](gorseller/asansor.png) |
-| Kemik Kurdu, altı bosstan biri | Her katın sonundaki soru: yukarı mı, daha derine mi? |
+| Kemik Kurdu, yedi bosstan biri | Her katın sonundaki soru: yukarı mı, daha derine mi? |
 | ![Asansörün pazarlığı](gorseller/asansor-pazarlik.png) | ![Tüccarın tezgâhı](gorseller/tuccar-tezgah.png) |
 | Asansör bazen durur ve senden bir şey ister | Tüccar baktığın mala göre laf eder |
 | ![Çatlak duvar](gorseller/gizli-duvar.png) | ![Zula](gorseller/gizli-zula.png) |
@@ -73,6 +74,24 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Doğru iki güç bir araya gelince birleşir | Ateş ve bomba: Volkan |
 | ![Göktaşı](gorseller/evrim-goktasi.png) | ![Alevli kılıç](gorseller/evrim-alevli-kilic.png) |
 | Uydu taş ve buz: Göktaşı | Silahın da boss özüyle evrim geçirir |
+
+## Batık Şehir
+
+| | |
+|---|---|
+| ![Gelgit](gorseller/sehir-gelgit.png) | ![Denizanaları](gorseller/sehir-denizanasi.png) |
+| Su yükselince yavaşlarsın, oklar akıntının yönünü gösterir | Denizanasının elektriği suyla sana kadar gelir |
+| ![Karanlıkta bir fener](gorseller/fener-baligi-karanlik.png) | ![Fener Balığı](gorseller/fener-baligi.png) |
+| Bir fener yanıyor ama senin değil | Fener Balığı yaklaşanı yutar |
+
+## Elden çıkan silahlar
+
+| | |
+|---|---|
+| ![Silahçıdaki yeni silahlar](gorseller/yeni-silahlar.png) | ![Bumerang](gorseller/bumerang.png) |
+| Üç yeni silah silahçıda seni bekler | Bumerang gider gelir, iki yönde de vurur |
+| ![Zincirli orak](gorseller/zincirli-orak.png) | ![Fener asası](gorseller/fener-asasi.png) |
+| Zincirli orak uzaktakini çeker, özel vuruşta çevrende döner | Fener asasının bıraktığı ışığa değen düşman patlar |
 
 ## Karakterlerin yetenekleri
 

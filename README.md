@@ -16,11 +16,12 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Karaktere özel yetenekler:** yerin altına dal, duman at, kalkanını kaldır, zıpkınla çek ya da bir fıçının içinde yuvarlan.
 - **Dokuz silah:** kılıç, mızrak, hançer, çekiç, balta, yay, bumerang, zincirli orak ve fener asası.
 - **Silah yolları:** bosslardan düşen özlerle silahın değişir. Alevli kılıç, buzlu çekiç, çatallı yay... Toplam 27 yol var, ikisini karıştırabilirsin.
+- **Numara öğrenen düşmanlar:** aşağı indikçe slime iz bırakır, yarasa ikinci kez dalar, iskelet kemik fırlatır, büyücü yanından kaçar.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
 - **Balık tutma:** kamptaki gölete olta at, doğru anda çek. Aşçı balığı pişirirse bir sonraki inişe küçük bir güçle başlarsın.
 - **Hayvanlar:** madende yaralı bulduğun hayvanı kurtarırsın, peşine takılır ve sana yardım eder. Beş hayvan var, gölette tuttuğun balıklarla büyürler.
-- **Tur içi güçler ve evrim:** 30 güç var, bazıları birleşip bambaşka bir şeye dönüşür. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
+- **Tur içi güçler ve evrim:** 38 güç var, bazıları birleşip bambaşka bir şeye dönüşür. En güçlülerin küçük bir bedeli olur. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
 - **Takılar ve çanta:** iki yüzük ya da kolye takılır, kalanı çantada bekler. Kimi küçük bir iyilik yapar, kimi çok güçlüdür ama bir bedeli vardır.
 - **Batık Şehir:** en dipte su altında kalmış bir şehir var. Sular bir yükselir bir çekilir, akıntı seni sürükler.
 - **Yedi boss:** her birinin kendi oyunu var.
@@ -83,6 +84,24 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Su yükselince yavaşlarsın, oklar akıntının yönünü gösterir | Denizanasının elektriği suyla sana kadar gelir |
 | ![Karanlıkta bir fener](gorseller/fener-baligi-karanlik.png) | ![Fener Balığı](gorseller/fener-baligi.png) |
 | Bir fener yanıyor ama senin değil | Fener Balığı yaklaşanı yutar |
+
+## Yeni güçler
+
+| | |
+|---|---|
+| ![Eksisi olan güçler](gorseller/guc-eksiler.png) | ![Tebeşir](gorseller/guc-tebesir.png) |
+| Çok güçlü olanların küçük bir bedeli var, kartta kırmızı yazar | Tebeşir: yürürken çizdiğin çizgiyi kapatırsan içinde kalanlar yaralanır |
+| ![Parlama](gorseller/guc-parlama.png) | ![Ruh dostu](gorseller/guc-ruh.png) |
+| Parlama: feneri birden açarsan yakındakiler sersemler | Ruh dostu: her beşinci düşmanın ruhu bir süre yanında dövüşür |
+| ![Kızgın taban](gorseller/guc-iz.png) | ![Rüşvet](gorseller/guc-rusvet.png) |
+| Kızgın taban: bastığın yer yanar, peşinden gelen de yanar | Rüşvet: düşmanlar seni bırakıp yerdeki altına koşar |
+
+## Düşmanların numaraları
+
+| | |
+|---|---|
+| ![Kemik fırlatan iskelet](gorseller/dusman-kemik.png) | ![İz bırakan slime](gorseller/dusman-slime.png) |
+| Uzakta durursan iskelet kemik fırlatır | Slime'ın bıraktığı yapışkan ize basarsan yavaşlarsın |
 
 ## Elden çıkan silahlar
 

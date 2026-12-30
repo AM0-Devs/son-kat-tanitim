@@ -27,7 +27,19 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Yedi boss:** her birinin kendi oyunu var.
 - **Fener:** yolunu aydınlatır ama seni de belli eder. Bazen kısmak daha iyidir.
 - **Seni hatırlayan bir maden:** öldüğün katta eski halinle karşılaşabilirsin.
+- **Yaşayan bir maden:** tavandan su damlar, közler uçuşur, duvarın içinden bir şeyler seni izler.
 - **Yirmi farklı son:** ve kamp ateşinin başında yavaş yavaş açılan bir hikâye.
+
+## Hareket halinde
+
+| | |
+|---|---|
+| ![Dövüş](gorseller/kavga.gif) | ![Asansör yolculuğu](gorseller/asansor-yolculugu.gif) |
+| Odadaki son düşman yavaş çekimde düşer, ruhu yukarı süzülür | Asansör seni bir kattan ötekine indirir |
+| ![Boss girişi](gorseller/boss-girisi.gif) | ![Boss sonu](gorseller/boss-sonu.gif) |
+| Her boss dövüşten önce kendini gösterir | Yenilen boss'un patlaması bütün odayı dalgalandırır |
+| ![Oda geçişi](gorseller/oda-gecisi.gif) | ![Duvardaki gözler](gorseller/duvardaki-gozler.gif) |
+| Kapıdan geçince odalar kayarak değişir | Duvarın içinden bakan gözler, yaklaşınca kapanır |
 
 ## Görüntüler
 

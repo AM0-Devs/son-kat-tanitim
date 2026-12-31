@@ -19,6 +19,7 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 - **Numara öğrenen düşmanlar:** aşağı indikçe slime iz bırakır, yarasa ikinci kez dalar, iskelet kemik fırlatır, büyücü yanından kaçar.
 - **Olaylı katlar:** su basmış bir kat, peşine düşen bir avcı, sönen fenerler ya da altınların arasında uyuyan düşmanlar.
 - **Büyüyen kamp:** topladığın malzemelerle yıkık yerleri onarırsın, iki ekran genişliğindeki kamp yavaş yavaş kalabalıklaşır.
+- **Ulu Ağaç:** yendiğin her boss kamptaki ağacı besler. Beş dalda 41 kalıcı yetenek açarsın.
 - **Balık tutma:** kamptaki gölete olta at, doğru anda çek. Aşçı balığı pişirirse bir sonraki inişe küçük bir güçle başlarsın.
 - **Hayvanlar:** madende yaralı bulduğun hayvanı kurtarırsın, peşine takılır ve sana yardım eder. Beş hayvan var, gölette tuttuğun balıklarla büyürler.
 - **Tur içi güçler ve evrim:** 38 güç var, bazıları birleşip bambaşka bir şeye dönüşür. En güçlülerin küçük bir bedeli olur. Ne işe yaradığını küçük bir dövüş sahnesiyle hemen görürsün.
@@ -53,12 +54,12 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 | Sekiz karakter, her birinin ayrı bir numarası var | Tebeşir: çizdiğin çizgiyi kapatırsan içindekiler yaralanır |
 | ![Zincirli orak](gorseller/zincirli-orak.png) | ![Volkan](gorseller/evrim-volkan.png) |
 | Zincirli orak özel vuruşta çevrende döner | Doğru iki güç birleşir: ateş ve bomba, Volkan olur |
-| ![Batık Şehir](gorseller/sehir-denizanasi.png) | ![Çanta](gorseller/canta.png) |
-| Batık Şehir: denizanasının elektriği suyla sana kadar gelir | Çantada iki takı yuvası var, kalanlar torbada bekler |
+| ![Batık Şehir](gorseller/sehir-denizanasi.png) | ![Hayvanlar](gorseller/hayvanlar.png) |
+| Batık Şehir: denizanasının elektriği suyla sana kadar gelir | İnişe hangi hayvanla gideceğini kampta seçersin |
 | ![Kamp](gorseller/kamp-golet.png) | ![Balık tutma](gorseller/balik-cek.png) |
 | Kurtardığın her insan kampta göletin yanına çadırını kurar | Çizgi yeşildeyken çek, yoksa misina kopar |
-| ![Hayvanlar](gorseller/hayvanlar.png) | ![Mezar](gorseller/mezar.png) |
-| İnişe hangi hayvanla gideceğini kampta seçersin | Mezarı kazarsan ne çıkacağı belli olmaz |
+| ![Ulu Ağaç](gorseller/ulu-agac.png) | ![Kamptaki ağaç](gorseller/kamp-agac.png) |
+| Ulu Ağaç: yenilen her boss sana yeni dallar açtırır | Puan verdikçe ağaç kampın ortasında büyür |
 
 ## Durum
 

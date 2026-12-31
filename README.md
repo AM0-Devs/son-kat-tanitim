@@ -46,10 +46,10 @@ Eski bir madenin asansörüne biniyorsun. Her katın sonunda aynı soru: altın�
 
 | | |
 |---|---|
-| ![Asansör](gorseller/asansor.png) | ![Tüccarın tezgâhı](gorseller/tuccar-tezgah.png) |
-| Her katın sonundaki soru: yukarı mı, daha derine mi? | Tüccar baktığın mala göre laf eder |
-| ![Kemik Kurdu](gorseller/kemik-kurdu.png) | ![Fener Balığı](gorseller/fener-baligi.png) |
-| Kemik Kurdu, yedi bosstan biri | Fener Balığı karanlıkta yaklaşanı yutar |
+| ![Asansör](gorseller/asansor.png) | ![Fener Balığı](gorseller/fener-baligi.png) |
+| Her katın sonundaki soru: yukarı mı, daha derine mi? | Fener Balığı karanlıkta yaklaşanı yutar |
+| ![Kraliçenin kafesi](gorseller/kralice-kafes.png) | ![Üç gölge](gorseller/uc-golge.png) |
+| Öfkelenen Kraliçe seni billur bir kafese kapatır | Canı azalan Gölge üçe bölünür, çizgilerden çekil |
 | ![Karakterler](gorseller/karakterler.png) | ![Tebeşir gücü](gorseller/guc-tebesir.png) |
 | Sekiz karakter, her birinin ayrı bir numarası var | Tebeşir: çizdiğin çizgiyi kapatırsan içindekiler yaralanır |
 | ![Zincirli orak](gorseller/zincirli-orak.png) | ![Volkan](gorseller/evrim-volkan.png) |
